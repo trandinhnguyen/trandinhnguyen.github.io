@@ -47,6 +47,11 @@ params:
 
   mainSections: [posts]
 
+  # Search engine ownership verification (Google Search Console)
+  analytics:
+    google:
+      SiteVerificationTag: X5MfJtbNAitIJkKuS6y2tPPU-JmmlyXVESSNRaDnrt4
+
   # Comments via giscus (GitHub Discussions). Turn off per page with `comments: false`.
   comments: true
   giscus:

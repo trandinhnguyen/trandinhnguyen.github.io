@@ -74,12 +74,16 @@ params:
   # Social icons on the home page. Uncomment and fill in the ones you use.
   # Full list of supported names: https://github.com/adityatelange/hugo-PaperMod/wiki/Icons
   socialIcons:
-    # - name: rss
-    #   url: index.xml
+    - name: rss
+      url: index.xml
     - name: github
       url: https://github.com/trandinhnguyen
     - name: linkedin
       url: https://www.linkedin.com/in/nguyentran9122000
+    - name: instagram
+      url: https://www.instagram.com/tran.nguyen.912
+    - name: email
+      url: nguyentran9122000@gmail.com
     # - name: x
     #   url: https://x.com/<your-handle>
 

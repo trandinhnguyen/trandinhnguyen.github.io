@@ -1,0 +1,132 @@
+baseURL: https://trandinhnguyen.github.io/
+locale: en-us
+title: Nguyen Tran
+theme: PaperMod
+
+enableRobotsTXT: true
+enableEmoji: true
+buildDrafts: false
+buildFuture: false
+buildExpired: false
+
+pagination:
+  pagerSize: 10
+
+minify:
+  disableXML: true
+  minifyOutput: true
+
+# JSON output on the home page powers the /search/ page
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
+params:
+  env: production          # enables SEO meta tags, OpenGraph, Twitter cards
+  title: Nguyen Tran
+  description: "Personal blog of Nguyen Tran — notes on software, learning, and life."
+  keywords: [Blog, Notes]
+  author: Nguyen Tran
+  DateFormat: "January 2, 2006"
+  defaultTheme: auto       # auto | light | dark
+  disableThemeToggle: false
+
+  ShowReadingTime: true
+  ShowWordCount: false
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowRssButtonInSectionTermList: true
+  ShowAllPagesInArchive: false
+  ShowPageNums: true
+  ShowToc: true
+  TocOpen: false
+
+  mainSections: [posts]
+
+  # Comments via giscus (GitHub Discussions). Turn off per page with `comments: false`.
+  comments: true
+  giscus:
+    repo: trandinhnguyen/trandinhnguyen.github.io
+    repoId: R_kgDOWDpw2g
+    category: Announcements
+    categoryId: DIC_kwDOWDpw2s4DMc1Y
+    mapping: pathname        # one discussion per page URL
+    inputPosition: bottom
+    lang: en
+    lightTheme: light
+    darkTheme: dark
+
+  # Home page intro (shown above the post list)
+  homeInfoParams:
+    Title: "Hi, I'm Nguyen"
+    Content: >
+      Welcome to my blog. I write about things I'm building and learning.
+
+  # Social icons on the home page. Uncomment and fill in the ones you use.
+  # Full list of supported names: https://github.com/adityatelange/hugo-PaperMod/wiki/Icons
+  socialIcons:
+    # - name: rss
+    #   url: index.xml
+    - name: github
+      url: https://github.com/trandinhnguyen
+    - name: linkedin
+      url: https://www.linkedin.com/in/nguyentran9122000
+    # - name: x
+    #   url: https://x.com/<your-handle>
+
+  cover:
+    hidden: false
+    hiddenInList: true
+    hiddenInSingle: false
+
+  # Fuse.js options for the search page
+  fuseOpts:
+    isCaseSensitive: false
+    shouldSort: true
+    location: 0
+    distance: 1000
+    threshold: 0.4
+    minMatchCharLength: 0
+    limit: 10
+    keys: ["title", "permalink", "summary", "content"]
+
+menu:
+  main:
+    - identifier: posts
+      name: Posts
+      url: /posts/
+      weight: 10
+    - identifier: archives
+      name: Archive
+      url: /archives/
+      weight: 20
+    - identifier: tags
+      name: Tags
+      url: /tags/
+      weight: 30
+    - identifier: search
+      name: Search
+      url: /search/
+      weight: 40
+    - identifier: about
+      name: About
+      url: /about/
+      weight: 50
+
+taxonomies:
+  category: categories
+  tag: tags
+  series: series
+
+markup:
+  highlight:
+    noClasses: false       # let PaperMod's own syntax-highlighting CSS apply
+    codeFences: true
+    guessSyntax: true
+  goldmark:
+    renderer:
+      unsafe: true         # allow raw HTML inside Markdown

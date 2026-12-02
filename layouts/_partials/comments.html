@@ -1,0 +1,50 @@
+{{- /*
+  giscus comments (https://giscus.app), stored as GitHub Discussions.
+  Overrides PaperMod's empty comments partial. Rendered on pages where `comments: true`.
+  Config lives under `params.giscus` in hugo.yaml (Hugo lowercases param keys, hence `.repoid` etc.).
+  The comment widget follows PaperMod's light/dark toggle via the <html data-theme> attribute.
+*/ -}}
+{{- with site.Params.giscus }}
+<div id="giscus-comments" style="margin-top: 2.5rem;"></div>
+<script>
+  (function () {
+    const lightTheme = {{ .lighttheme | default "light" }};
+    const darkTheme = {{ .darktheme | default "dark" }};
+    const pickTheme = () =>
+      document.documentElement.dataset.theme === "dark" ? darkTheme : lightTheme;
+
+    const attrs = {
+      "data-repo": {{ .repo }},
+      "data-repo-id": {{ .repoid }},
+      "data-category": {{ .category }},
+      "data-category-id": {{ .categoryid }},
+      "data-mapping": {{ .mapping | default "pathname" }},
+      "data-strict": "1",
+      "data-reactions-enabled": "1",
+      "data-emit-metadata": "0",
+      "data-input-position": {{ .inputposition | default "bottom" }},
+      "data-lang": {{ .lang | default "en" }},
+      "data-loading": "lazy",
+      "data-theme": pickTheme(),
+    };
+
+    const script = document.createElement("script");
+    script.src = "https://giscus.app/client.js";
+    script.crossOrigin = "anonymous";
+    script.async = true;
+    for (const [k, v] of Object.entries(attrs)) script.setAttribute(k, v);
+    document.getElementById("giscus-comments").appendChild(script);
+
+    // Re-theme the giscus iframe whenever PaperMod's theme toggle flips <html data-theme>.
+    new MutationObserver(() => {
+      const frame = document.querySelector("iframe.giscus-frame");
+      if (!frame) return;
+      frame.contentWindow.postMessage(
+        { giscus: { setConfig: { theme: pickTheme() } } },
+        "https://giscus.app"
+      );
+    }).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+  })();
+</script>
+<noscript>Please enable JavaScript to view the comments powered by giscus.</noscript>
+{{- end }}

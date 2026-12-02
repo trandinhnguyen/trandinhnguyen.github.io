@@ -1,0 +1,7 @@
+{{- /* Custom <head> content. Overrides PaperMod's empty extend_head partial. */ -}}
+
+{{- /* GoatCounter analytics (https://nguyentran.goatcounter.com). Production builds only,
+       so local `hugo server` previews don't count as visits. */ -}}
+{{- if hugo.IsProduction }}
+<script data-goatcounter="https://nguyentran.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+{{- end }}

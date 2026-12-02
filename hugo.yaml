@@ -83,7 +83,7 @@ params:
     - name: instagram
       url: https://www.instagram.com/tran.nguyen.912
     - name: email
-      url: nguyentran9122000@gmail.com
+      url: mailto:nguyentran9122000@gmail.com
     # - name: x
     #   url: https://x.com/<your-handle>
 

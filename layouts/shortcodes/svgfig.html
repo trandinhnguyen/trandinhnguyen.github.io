@@ -1,0 +1,16 @@
+{{- /* Inline an SVG from the page bundle so it can use the page's CSS (light/dark).
+       Usage: {{< svgfig src="stack.svg" num="1" title="The stack" >}}Caption, **markdown** ok{{< /svgfig >}} */ -}}
+{{- $src := .Get "src" -}}
+{{- $res := .Page.Resources.Get $src -}}
+{{- if not $res }}{{ errorf "svgfig: %q not found in page bundle of %s" $src .Page.File.Path }}{{ end -}}
+{{- if not (.Page.Store.Get "sf-defs") }}{{ .Page.Store.Set "sf-defs" true -}}
+<svg class="svgfig sf-defs" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+{{- range $id, $cls := dict "sf-ah" "mk-m" "sf-ahc" "mk-c" "sf-aht" "mk-t" "sf-ahv" "mk-v" }}
+<marker id="{{ $id }}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="{{ $cls }}"/></marker>
+{{- end }}
+</defs></svg>
+{{- end }}
+<figure class="svgfig">
+<div class="svgfig-scroll">{{ $res.Content | safeHTML }}</div>
+<figcaption>{{ with .Get "num" }}<b>Figure {{ . }}{{ with $.Get "title" }} · {{ . }}{{ end }}.</b> {{ end }}{{ .Inner | $.Page.RenderString }}</figcaption>
+</figure>

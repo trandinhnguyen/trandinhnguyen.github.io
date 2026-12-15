@@ -1,0 +1,37 @@
+<svg viewBox="0 0 820 316" role="img" aria-label="Loop of five steps: fetch new requests, schedule with capacity and micro-batch schedulers, forward pass in the ModelEngine, sample next tokens, update and free finished requests. A ResourceManager with the KV cache manager prepares resources before the forward pass and frees them afterwards.">
+<rect x="20" y="30" width="122" height="56" rx="7" class="b"/>
+<rect x="26" y="24" width="122" height="56" rx="7" class="b"/>
+<text x="87" y="49" text-anchor="middle" class="tb">Request queue</text>
+<text x="87" y="67" text-anchor="middle" class="ts">from LLM API</text>
+<line x1="148" y1="55" x2="178" y2="55" class="ln" marker-end="url(#sf-ah)"/>
+<rect x="180" y="28" width="180" height="56" rx="8" class="bc"/>
+<text x="270" y="51" text-anchor="middle" class="tb">1 · Fetch</text>
+<text x="270" y="69" text-anchor="middle" class="ts">pull new requests</text>
+<rect x="400" y="28" width="200" height="56" rx="8" class="bc"/>
+<text x="500" y="51" text-anchor="middle" class="tb">2 · Schedule</text>
+<text x="500" y="69" text-anchor="middle" class="ts">CapacityScheduler → MicroBatch</text>
+<rect x="620" y="130" width="180" height="56" rx="8" class="bc"/>
+<text x="710" y="153" text-anchor="middle" class="tb">3 · Forward pass</text>
+<text x="710" y="171" text-anchor="middle" class="ts">ModelEngine · CUDA graphs</text>
+<rect x="400" y="236" width="200" height="56" rx="8" class="bc"/>
+<text x="500" y="259" text-anchor="middle" class="tb">4 · Sample</text>
+<text x="500" y="277" text-anchor="middle" class="ts">logits → next token per request</text>
+<rect x="180" y="236" width="180" height="56" rx="8" class="bc"/>
+<text x="270" y="259" text-anchor="middle" class="tb">5 · Update &amp; free</text>
+<text x="270" y="277" text-anchor="middle" class="ts">append tokens, finish requests</text>
+<line x1="360" y1="56" x2="398" y2="56" class="lc" marker-end="url(#sf-ahc)"/>
+<polyline points="600,56 710,56 710,128" class="lc" marker-end="url(#sf-ahc)"/>
+<polyline points="710,186 710,264 602,264" class="lc" marker-end="url(#sf-ahc)"/>
+<line x1="400" y1="264" x2="362" y2="264" class="lc" marker-end="url(#sf-ahc)"/>
+<line x1="200" y1="236" x2="200" y2="86" class="lc" marker-end="url(#sf-ahc)"/>
+<text x="192" y="166" text-anchor="end" class="ts">next step</text>
+<rect x="290" y="130" width="230" height="56" rx="8" class="bt"/>
+<text x="405" y="153" text-anchor="middle" class="tb tt">ResourceManager</text>
+<text x="405" y="171" text-anchor="middle" class="ts">KVCacheManager · spec-decode state</text>
+<line x1="470" y1="128" x2="470" y2="88" class="lt dash" marker-end="url(#sf-aht)"/>
+<text x="477" y="114" class="ts">prepare_resources</text>
+<line x1="330" y1="188" x2="330" y2="234" class="lt dash" marker-start="url(#sf-aht)"/>
+<text x="337" y="216" class="ts">update / free_resources</text>
+<line x1="520" y1="158" x2="618" y2="158" class="lt dash" marker-end="url(#sf-aht)"/>
+<text x="569" y="150" text-anchor="middle" class="ts">KV blocks</text>
+</svg>

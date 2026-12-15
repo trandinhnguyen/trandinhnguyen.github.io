@@ -1,0 +1,33 @@
+<svg viewBox="0 0 820 262" role="img" aria-label="Without chunking, step 2 processes a 6000-token prompt at once, far above a 2048-token budget, stalling decodes. With chunked prefill the prompt is split into three chunks under the 2048 budget, alongside decode tokens every step.">
+<text x="20" y="20" class="th">Without chunking</text>
+<text x="430" y="20" class="th">With chunked prefill · max_num_tokens = 2048</text>
+<line x1="20" y1="222" x2="390" y2="222" class="ln"/>
+<line x1="430" y1="222" x2="800" y2="222" class="ln"/>
+<rect x="44" y="214" width="40" height="8" class="bt"/>
+<rect x="104" y="34" width="40" height="180" class="bc"/><rect x="104" y="214" width="40" height="8" class="bt"/>
+<rect x="164" y="214" width="40" height="8" class="bt"/>
+<rect x="224" y="214" width="40" height="8" class="bt"/>
+<rect x="284" y="214" width="40" height="8" class="bt"/>
+<text x="152" y="60" class="t tc">6,000-token prompt</text>
+<text x="152" y="77" class="ts">in a single step: every decoding</text>
+<text x="152" y="93" class="ts">request waits for it to finish</text>
+<line x1="20" y1="160.6" x2="390" y2="160.6" class="lc dash"/>
+<text x="386" y="154" text-anchor="end" class="ts tc">2,048</text>
+<rect x="454" y="160.8" width="40" height="53.2" class="bc"/><rect x="454" y="214" width="40" height="8" class="bt"/>
+<rect x="514" y="160.8" width="40" height="53.2" class="bc"/><rect x="514" y="214" width="40" height="8" class="bt"/>
+<rect x="574" y="164.4" width="40" height="49.6" class="bc"/><rect x="574" y="214" width="40" height="8" class="bt"/>
+<rect x="634" y="214" width="40" height="8" class="bt"/>
+<rect x="694" y="214" width="40" height="8" class="bt"/>
+<line x1="430" y1="160.6" x2="800" y2="160.6" class="lc dash"/>
+<text x="796" y="154" text-anchor="end" class="ts tc">budget 2,048</text>
+<text x="474" y="150" text-anchor="middle" class="tms">chunk 1</text>
+<text x="534" y="150" text-anchor="middle" class="tms">chunk 2</text>
+<text x="594" y="150" text-anchor="middle" class="tms">chunk 3</text>
+<g class="ts">
+<text x="64" y="240" text-anchor="middle" class="ts">1</text><text x="124" y="240" text-anchor="middle" class="ts">2</text><text x="184" y="240" text-anchor="middle" class="ts">3</text><text x="244" y="240" text-anchor="middle" class="ts">4</text><text x="304" y="240" text-anchor="middle" class="ts">5</text>
+<text x="474" y="240" text-anchor="middle" class="ts">1</text><text x="534" y="240" text-anchor="middle" class="ts">2</text><text x="594" y="240" text-anchor="middle" class="ts">3</text><text x="654" y="240" text-anchor="middle" class="ts">4</text><text x="714" y="240" text-anchor="middle" class="ts">5</text>
+</g>
+<text x="20" y="256" class="ts">step →</text>
+<rect x="430" y="247" width="12" height="10" class="bt"/><text x="448" y="256" class="ts">decode tokens (enlarged to be visible)</text>
+<rect x="690" y="247" width="12" height="10" class="bc"/><text x="708" y="256" class="ts">prompt tokens</text>
+</svg>

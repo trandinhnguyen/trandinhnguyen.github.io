@@ -1,0 +1,77 @@
+<svg viewBox="0 0 800 330" role="img" aria-label="Gantt chart comparing static batching, where slots sit idle until the longest request finishes, with in-flight batching, where finished slots are refilled immediately and more requests complete in the same time.">
+<defs><pattern id="sf-idle" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" class="bp" style="stroke:none"/><line x1="0" y1="0" x2="0" y2="8" class="ln" style="stroke-width:3;stroke:var(--sf-warn);opacity:.45"/></pattern></defs>
+<text x="20" y="50" class="ts">slot 1</text>
+<rect x="104" y="34" width="672" height="24" rx="3" style="fill:url(#sf-idle);stroke:var(--sf-line);stroke-dasharray:4 3"/>
+<rect x="105" y="34" width="190" height="24" rx="3" class="bc"/>
+<text x="114" y="50" class="tm">A</text>
+<rect x="585" y="34" width="190" height="24" rx="3" class="bc"/>
+<text x="594" y="50" class="tm">E …</text>
+<text x="20" y="80" class="ts">slot 2</text>
+<rect x="104" y="64" width="672" height="24" rx="3" style="fill:url(#sf-idle);stroke:var(--sf-line);stroke-dasharray:4 3"/>
+<rect x="105" y="64" width="478" height="24" rx="3" class="bt"/>
+<text x="114" y="80" class="tm">B</text>
+<rect x="585" y="64" width="190" height="24" rx="3" class="bt"/>
+<text x="594" y="80" class="tm">F</text>
+<text x="20" y="110" class="ts">slot 3</text>
+<rect x="104" y="94" width="672" height="24" rx="3" style="fill:url(#sf-idle);stroke:var(--sf-line);stroke-dasharray:4 3"/>
+<rect x="105" y="94" width="286" height="24" rx="3" class="bv"/>
+<text x="114" y="110" class="tm">C</text>
+<rect x="585" y="94" width="190" height="24" rx="3" class="bv"/>
+<text x="594" y="110" class="tm">G …</text>
+<text x="20" y="140" class="ts">slot 4</text>
+<rect x="104" y="124" width="672" height="24" rx="3" style="fill:url(#sf-idle);stroke:var(--sf-line);stroke-dasharray:4 3"/>
+<rect x="105" y="124" width="142" height="24" rx="3" class="bp"/>
+<text x="114" y="140" class="tm">D</text>
+<rect x="585" y="124" width="142" height="24" rx="3" class="bp"/>
+<text x="594" y="140" class="tm">H</text>
+<text x="20" y="22" class="tb">Static batching</text>
+<text x="776" y="22" text-anchor="end" class="t tw">6 requests finished · 18 idle slot-steps</text>
+<text x="20" y="206" class="ts">slot 1</text>
+<rect x="104" y="190" width="672" height="24" rx="3" style="fill:url(#sf-idle);stroke:var(--sf-line);stroke-dasharray:4 3"/>
+<rect x="105" y="190" width="190" height="24" rx="3" class="bc"/>
+<text x="114" y="206" class="tm">A</text>
+<rect x="297" y="190" width="190" height="24" rx="3" class="bt"/>
+<text x="306" y="206" class="tm">F</text>
+<rect x="489" y="190" width="142" height="24" rx="3" class="bp"/>
+<text x="498" y="206" class="tm">H</text>
+<rect x="633" y="190" width="142" height="24" rx="3" class="bv"/>
+<text x="642" y="206" class="tm">K …</text>
+<text x="20" y="236" class="ts">slot 2</text>
+<rect x="104" y="220" width="672" height="24" rx="3" style="fill:url(#sf-idle);stroke:var(--sf-line);stroke-dasharray:4 3"/>
+<rect x="105" y="220" width="478" height="24" rx="3" class="bt"/>
+<text x="114" y="236" class="tm">B</text>
+<rect x="585" y="220" width="190" height="24" rx="3" class="bt"/>
+<text x="594" y="236" class="tm">J …</text>
+<text x="20" y="266" class="ts">slot 3</text>
+<rect x="104" y="250" width="672" height="24" rx="3" style="fill:url(#sf-idle);stroke:var(--sf-line);stroke-dasharray:4 3"/>
+<rect x="105" y="250" width="286" height="24" rx="3" class="bv"/>
+<text x="114" y="266" class="tm">C</text>
+<rect x="393" y="250" width="286" height="24" rx="3" class="bv"/>
+<text x="402" y="266" class="tm">G</text>
+<rect x="681" y="250" width="94" height="24" rx="3" class="bp"/>
+<text x="690" y="266" class="tm">L …</text>
+<text x="20" y="296" class="ts">slot 4</text>
+<rect x="104" y="280" width="672" height="24" rx="3" style="fill:url(#sf-idle);stroke:var(--sf-line);stroke-dasharray:4 3"/>
+<rect x="105" y="280" width="142" height="24" rx="3" class="bp"/>
+<text x="114" y="296" class="tm">D</text>
+<rect x="249" y="280" width="238" height="24" rx="3" class="bc"/>
+<text x="258" y="296" class="tm">E</text>
+<rect x="489" y="280" width="286" height="24" rx="3" class="bc"/>
+<text x="498" y="296" class="tm">I …</text>
+<text x="20" y="178" class="tb">In-flight batching</text>
+<text x="776" y="178" text-anchor="end" class="t tt">8 requests finished · 0 idle slot-steps</text>
+<text x="128" y="322" text-anchor="middle" class="tms">0</text>
+<text x="176" y="322" text-anchor="middle" class="tms">1</text>
+<text x="224" y="322" text-anchor="middle" class="tms">2</text>
+<text x="272" y="322" text-anchor="middle" class="tms">3</text>
+<text x="320" y="322" text-anchor="middle" class="tms">4</text>
+<text x="368" y="322" text-anchor="middle" class="tms">5</text>
+<text x="416" y="322" text-anchor="middle" class="tms">6</text>
+<text x="464" y="322" text-anchor="middle" class="tms">7</text>
+<text x="512" y="322" text-anchor="middle" class="tms">8</text>
+<text x="560" y="322" text-anchor="middle" class="tms">9</text>
+<text x="608" y="322" text-anchor="middle" class="tms">10</text>
+<text x="656" y="322" text-anchor="middle" class="tms">11</text>
+<text x="704" y="322" text-anchor="middle" class="tms">12</text>
+<text x="752" y="322" text-anchor="middle" class="tms">13</text>
+<text x="20" y="322" class="ts">step →</text></svg>

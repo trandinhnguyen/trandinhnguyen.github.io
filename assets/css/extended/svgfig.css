@@ -1,0 +1,41 @@
+/* Inline SVG figures (shortcode `svgfig`). Palette from the TensorRT-LLM field guide;
+   s1/s2 are the dataviz reference palette's first two categorical slots. */
+.svgfig {
+  --sf-surface: #FFFFFF; --sf-panel: #E8ECE6; --sf-fg: #1A201F; --sf-muted: #56615D; --sf-line: #C5CCC4;
+  --sf-copper: #A2531A; --sf-copper-soft: #F4E3D3; --sf-teal: #19665F; --sf-teal-soft: #D4EAE6;
+  --sf-violet: #574A8C; --sf-violet-soft: #E5E1F2; --sf-warn: #B0281F;
+  --sf-s1: #257de0; --sf-s2: #f47230;
+  --sf-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, "Helvetica Neue", sans-serif;
+  --sf-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  margin: 2rem 0;
+}
+:root[data-theme="dark"] .svgfig {
+  --sf-surface: #171C1B; --sf-panel: #1F2624; --sf-fg: #E1E7E4; --sf-muted: #98A49F; --sf-line: #33403B;
+  --sf-copper: #E59457; --sf-copper-soft: #3A291B; --sf-teal: #5CC2B6; --sf-teal-soft: #15332F;
+  --sf-violet: #AC9EE0; --sf-violet-soft: #29243F; --sf-warn: #F08880;
+  --sf-s1: #338ced; --sf-s2: #e76624;
+}
+.svgfig .svgfig-scroll { overflow-x: auto; }
+.svgfig svg { display: block; width: 100%; min-width: 600px; height: auto; }
+.svgfig figcaption { margin-top: .6rem; font-size: .9rem; color: var(--secondary); text-align: left; }
+.svgfig .b  { fill: var(--sf-surface); stroke: var(--sf-line); stroke-width: 1.2; }
+.svgfig .bp { fill: var(--sf-panel); stroke: var(--sf-line); stroke-width: 1.2; }
+.svgfig .bc { fill: var(--sf-copper-soft); stroke: var(--sf-copper); stroke-width: 1.4; }
+.svgfig .bt { fill: var(--sf-teal-soft); stroke: var(--sf-teal); stroke-width: 1.4; }
+.svgfig .bv { fill: var(--sf-violet-soft); stroke: var(--sf-violet); stroke-width: 1.4; }
+.svgfig .s1 { fill: var(--sf-s1); } .svgfig .s2 { fill: var(--sf-s2); }
+.svgfig .ln { stroke: var(--sf-muted); stroke-width: 1.4; fill: none; }
+.svgfig .lc { stroke: var(--sf-copper); stroke-width: 1.6; fill: none; }
+.svgfig .lt { stroke: var(--sf-teal); stroke-width: 1.6; fill: none; }
+.svgfig .lv { stroke: var(--sf-violet); stroke-width: 1.6; fill: none; }
+.svgfig .dash { stroke-dasharray: 5 4; }
+.svgfig .t   { fill: var(--sf-fg); font: 500 13px var(--sf-sans); }
+.svgfig .tb  { fill: var(--sf-fg); font: 700 13.5px var(--sf-sans); }
+.svgfig .ts  { fill: var(--sf-muted); font: 400 11.5px var(--sf-sans); }
+.svgfig .tm  { fill: var(--sf-fg); font: 500 12px var(--sf-mono); }
+.svgfig .tms { fill: var(--sf-muted); font: 400 11px var(--sf-mono); }
+.svgfig .th  { fill: var(--sf-muted); font: 600 11px var(--sf-sans); letter-spacing: .1em; text-transform: uppercase; }
+.svgfig .tc { fill: var(--sf-copper); } .svgfig .tt { fill: var(--sf-teal); }
+.svgfig .tv { fill: var(--sf-violet); } .svgfig .tw { fill: var(--sf-warn); }
+.sf-defs .mk-m { fill: var(--sf-muted); } .sf-defs .mk-c { fill: var(--sf-copper); }
+.sf-defs .mk-t { fill: var(--sf-teal); }  .sf-defs .mk-v { fill: var(--sf-violet); }

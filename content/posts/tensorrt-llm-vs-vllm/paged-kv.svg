@@ -1,0 +1,68 @@
+<svg viewBox="0 0 820 262" role="img" aria-label="Request A has three logical blocks mapped to physical blocks 3, 9 and 14. Request B has two blocks mapped to 3 and 20. Physical block 3 holds the shared system prompt and has reference count 2.">
+<text x="20" y="22" class="th">Logical view, per request</text>
+<text x="20" y="48" class="t">Request A · system prompt + question 1</text>
+<rect x="20" y="58" width="60" height="34" rx="4" class="bv"/><text x="50" y="80" text-anchor="middle" class="tm">A0</text>
+<rect x="86" y="58" width="60" height="34" rx="4" class="bc"/><text x="116" y="80" text-anchor="middle" class="tm">A1</text>
+<rect x="152" y="58" width="60" height="34" rx="4" class="bc"/><text x="182" y="80" text-anchor="middle" class="tm">A2</text>
+<text x="228" y="80" class="tm">→ table [3, 9, 14]</text>
+<text x="20" y="134" class="t">Request B · same system prompt + question 2</text>
+<rect x="20" y="144" width="60" height="34" rx="4" class="bv"/><text x="50" y="166" text-anchor="middle" class="tm">B0</text>
+<rect x="86" y="144" width="60" height="34" rx="4" class="bt"/><text x="116" y="166" text-anchor="middle" class="tm">B1</text>
+<text x="228" y="166" class="tm">→ table [3, 20]</text>
+<line x1="400" y1="30" x2="400" y2="214" class="ln dash"/>
+<text x="430" y="22" class="th">Physical KV pool on the GPU · 32 tokens per block</text>
+<rect x="430" y="34" width="56" height="34" rx="4" class="b"/>
+<text x="458" y="55" text-anchor="middle" class="tms">#0</text>
+<rect x="492" y="34" width="56" height="34" rx="4" class="b"/>
+<text x="520" y="55" text-anchor="middle" class="tms">#1</text>
+<rect x="554" y="34" width="56" height="34" rx="4" class="b"/>
+<text x="582" y="55" text-anchor="middle" class="tms">#2</text>
+<rect x="616" y="34" width="56" height="34" rx="4" class="bv"/>
+<text x="644" y="55" text-anchor="middle" class="tm" style="font-size:10.5px">#3 A0·B0</text>
+<rect x="678" y="34" width="56" height="34" rx="4" class="b"/>
+<text x="706" y="55" text-anchor="middle" class="tms">#4</text>
+<rect x="740" y="34" width="56" height="34" rx="4" class="b"/>
+<text x="768" y="55" text-anchor="middle" class="tms">#5</text>
+<rect x="430" y="78" width="56" height="34" rx="4" class="b"/>
+<text x="458" y="99" text-anchor="middle" class="tms">#6</text>
+<rect x="492" y="78" width="56" height="34" rx="4" class="b"/>
+<text x="520" y="99" text-anchor="middle" class="tms">#7</text>
+<rect x="554" y="78" width="56" height="34" rx="4" class="b"/>
+<text x="582" y="99" text-anchor="middle" class="tms">#8</text>
+<rect x="616" y="78" width="56" height="34" rx="4" class="bc"/>
+<text x="644" y="99" text-anchor="middle" class="tm" style="font-size:10.5px">#9 A1</text>
+<rect x="678" y="78" width="56" height="34" rx="4" class="b"/>
+<text x="706" y="99" text-anchor="middle" class="tms">#10</text>
+<rect x="740" y="78" width="56" height="34" rx="4" class="b"/>
+<text x="768" y="99" text-anchor="middle" class="tms">#11</text>
+<rect x="430" y="122" width="56" height="34" rx="4" class="b"/>
+<text x="458" y="143" text-anchor="middle" class="tms">#12</text>
+<rect x="492" y="122" width="56" height="34" rx="4" class="b"/>
+<text x="520" y="143" text-anchor="middle" class="tms">#13</text>
+<rect x="554" y="122" width="56" height="34" rx="4" class="bc"/>
+<text x="582" y="143" text-anchor="middle" class="tm" style="font-size:10.5px">#14 A2</text>
+<rect x="616" y="122" width="56" height="34" rx="4" class="b"/>
+<text x="644" y="143" text-anchor="middle" class="tms">#15</text>
+<rect x="678" y="122" width="56" height="34" rx="4" class="b"/>
+<text x="706" y="143" text-anchor="middle" class="tms">#16</text>
+<rect x="740" y="122" width="56" height="34" rx="4" class="b"/>
+<text x="768" y="143" text-anchor="middle" class="tms">#17</text>
+<rect x="430" y="166" width="56" height="34" rx="4" class="b"/>
+<text x="458" y="187" text-anchor="middle" class="tms">#18</text>
+<rect x="492" y="166" width="56" height="34" rx="4" class="b"/>
+<text x="520" y="187" text-anchor="middle" class="tms">#19</text>
+<rect x="554" y="166" width="56" height="34" rx="4" class="bt"/>
+<text x="582" y="187" text-anchor="middle" class="tm" style="font-size:10.5px">#20 B1</text>
+<rect x="616" y="166" width="56" height="34" rx="4" class="b"/>
+<text x="644" y="187" text-anchor="middle" class="tms">#21</text>
+<rect x="678" y="166" width="56" height="34" rx="4" class="b"/>
+<text x="706" y="187" text-anchor="middle" class="tms">#22</text>
+<rect x="740" y="166" width="56" height="34" rx="4" class="b"/>
+<text x="768" y="187" text-anchor="middle" class="tms">#23</text>
+<g class="legendsvg">
+<rect x="20" y="230" width="12" height="12" rx="2" class="bv"/><text x="38" y="241" class="ts">shared prefix block (ref count 2, stored once)</text>
+<rect x="320" y="230" width="12" height="12" rx="2" class="bc"/><text x="338" y="241" class="ts">only A</text>
+<rect x="400" y="230" width="12" height="12" rx="2" class="bt"/><text x="418" y="241" class="ts">only B</text>
+<rect x="480" y="230" width="12" height="12" rx="2" class="b"/><text x="498" y="241" class="ts">free block, ready for any request</text>
+</g>
+</svg>

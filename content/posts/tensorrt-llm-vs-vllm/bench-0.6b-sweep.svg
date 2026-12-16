@@ -1,0 +1,28 @@
+<svg viewBox="0 0 820 300" role="img" aria-label="Qwen3-0.6B output throughput at 16, 32 and 64 concurrent requests, 512 in 512 out">
+<rect x="20" y="8" width="12" height="12" rx="2" class="s1"/><text x="38" y="18" class="t">TensorRT-LLM</text>
+<rect x="166.39999999999998" y="8" width="12" height="12" rx="2" class="s2"/><text x="184.39999999999998" y="18" class="t">vLLM</text>
+<text x="800" y="42" text-anchor="end" class="ts">output tokens/s · mean of 3 runs, whisker = min–max</text>
+<line x1="20.0" y1="238" x2="800.0" y2="238" class="ln"/>
+<path d="M92.0,238 V158.2 Q92.0,154.2 96.0,154.2 H144.0 Q148.0,154.2 148.0,158.2 V238 Z" class="s1"><title>TensorRT-LLM: 2,056 (runs 1,897–2,165)</title></path>
+<line x1="120.0" y1="160.7" x2="120.0" y2="149.8" class="whisk"/><line x1="115.0" y1="149.8" x2="125.0" y2="149.8" class="whisk"/><line x1="115.0" y1="160.7" x2="125.0" y2="160.7" class="whisk"/>
+<text x="120.0" y="142.8" text-anchor="middle" class="tms">2,056</text>
+<path d="M152.0,238 V153.5 Q152.0,149.5 156.0,149.5 H204.0 Q208.0,149.5 208.0,153.5 V238 Z" class="s2"><title>vLLM: 2,172 (runs 2,156–2,185)</title></path>
+<line x1="180.0" y1="150.1" x2="180.0" y2="148.9" class="whisk"/><line x1="175.0" y1="148.9" x2="185.0" y2="148.9" class="whisk"/><line x1="175.0" y1="150.1" x2="185.0" y2="150.1" class="whisk"/>
+<text x="180.0" y="141.9" text-anchor="middle" class="tms">2,172</text>
+<text x="150.0" y="256" text-anchor="middle" class="ts">16 concurrent</text>
+<path d="M352.0,238 V125.6 Q352.0,121.6 356.0,121.6 H404.0 Q408.0,121.6 408.0,125.6 V238 Z" class="s1"><title>TensorRT-LLM: 2,856 (runs 2,776–2,945)</title></path>
+<line x1="380.0" y1="124.8" x2="380.0" y2="118.0" class="whisk"/><line x1="375.0" y1="118.0" x2="385.0" y2="118.0" class="whisk"/><line x1="375.0" y1="124.8" x2="385.0" y2="124.8" class="whisk"/>
+<text x="380.0" y="111.0" text-anchor="middle" class="tms">2,856</text>
+<path d="M412.0,238 V133.1 Q412.0,129.1 416.0,129.1 H464.0 Q468.0,129.1 468.0,133.1 V238 Z" class="s2"><title>vLLM: 2,671 (runs 2,602–2,740)</title></path>
+<line x1="440.0" y1="132.0" x2="440.0" y2="126.3" class="whisk"/><line x1="435.0" y1="126.3" x2="445.0" y2="126.3" class="whisk"/><line x1="435.0" y1="132.0" x2="445.0" y2="132.0" class="whisk"/>
+<text x="440.0" y="119.3" text-anchor="middle" class="tms">2,671</text>
+<text x="410.0" y="256" text-anchor="middle" class="ts">32 concurrent</text>
+<path d="M612.0,238 V95.6 Q612.0,91.6 616.0,91.6 H664.0 Q668.0,91.6 668.0,95.6 V238 Z" class="s1"><title>TensorRT-LLM: 3,591 (runs 3,549–3,631)</title></path>
+<line x1="640.0" y1="93.3" x2="640.0" y2="90.0" class="whisk"/><line x1="635.0" y1="90.0" x2="645.0" y2="90.0" class="whisk"/><line x1="635.0" y1="93.3" x2="645.0" y2="93.3" class="whisk"/>
+<text x="640.0" y="83.0" text-anchor="middle" class="tms">3,591</text>
+<path d="M672.0,238 V101.9 Q672.0,97.9 676.0,97.9 H724.0 Q728.0,97.9 728.0,101.9 V238 Z" class="s2"><title>vLLM: 3,438 (runs 3,424–3,452)</title></path>
+<line x1="700.0" y1="98.4" x2="700.0" y2="97.3" class="whisk"/><line x1="695.0" y1="97.3" x2="705.0" y2="97.3" class="whisk"/><line x1="695.0" y1="98.4" x2="705.0" y2="98.4" class="whisk"/>
+<text x="700.0" y="90.3" text-anchor="middle" class="tms">3,438</text>
+<text x="670.0" y="256" text-anchor="middle" class="ts">64 concurrent</text>
+<text x="410.0" y="278" text-anchor="middle" class="tb">512 in · 512 out</text>
+</svg>

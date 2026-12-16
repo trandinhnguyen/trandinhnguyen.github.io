@@ -1,0 +1,30 @@
+<svg viewBox="0 0 820 300" role="img" aria-label="Time to first token with a shared 1,536-token prefix: TensorRT-LLM with and without block reuse, and vLLM">
+<rect x="20" y="8" width="12" height="12" rx="2" class="s1"/><text x="38" y="18" class="t">TensorRT-LLM</text>
+<rect x="166.39999999999998" y="8" width="12" height="12" rx="2" class="s3"/><text x="184.39999999999998" y="18" class="t">TensorRT-LLM, block reuse off</text>
+<rect x="452.19999999999993" y="8" width="12" height="12" rx="2" class="s2"/><text x="470.19999999999993" y="18" class="t">vLLM</text>
+<text x="800" y="42" text-anchor="end" class="ts">time to first token, lower is better · 1,536-token shared prefix + 256 unique in, 256 out</text>
+<line x1="20.0" y1="238" x2="395.0" y2="238" class="ln"/>
+<path d="M119.5,238 V189.9 Q119.5,185.9 123.5,185.9 H171.5 Q175.5,185.9 175.5,189.9 V238 Z" class="s1"><title>TensorRT-LLM: 100 ms (runs 95 ms–105 ms)</title></path>
+<line x1="147.5" y1="188.6" x2="147.5" y2="183.3" class="whisk"/><line x1="142.5" y1="183.3" x2="152.5" y2="183.3" class="whisk"/><line x1="142.5" y1="188.6" x2="152.5" y2="188.6" class="whisk"/>
+<text x="147.5" y="176.3" text-anchor="middle" class="tms">100 ms</text>
+<path d="M179.5,238 V96.0 Q179.5,92.0 183.5,92.0 H231.5 Q235.5,92.0 235.5,96.0 V238 Z" class="s3"><title>TensorRT-LLM, block reuse off: 281 ms (runs 278 ms–284 ms)</title></path>
+<line x1="207.5" y1="93.3" x2="207.5" y2="90.0" class="whisk"/><line x1="202.5" y1="90.0" x2="212.5" y2="90.0" class="whisk"/><line x1="202.5" y1="93.3" x2="212.5" y2="93.3" class="whisk"/>
+<text x="207.5" y="83.0" text-anchor="middle" class="tms">281 ms</text>
+<path d="M239.5,238 V186.4 Q239.5,182.4 243.5,182.4 H291.5 Q295.5,182.4 295.5,186.4 V238 Z" class="s2"><title>vLLM: 107 ms (runs 104 ms–109 ms)</title></path>
+<line x1="267.5" y1="184.0" x2="267.5" y2="181.2" class="whisk"/><line x1="262.5" y1="181.2" x2="272.5" y2="181.2" class="whisk"/><line x1="262.5" y1="184.0" x2="272.5" y2="184.0" class="whisk"/>
+<text x="267.5" y="174.2" text-anchor="middle" class="tms">107 ms</text>
+<text x="207.5" y="260" text-anchor="middle" class="tb">Qwen3-0.6B</text>
+<text x="207.5" y="277" text-anchor="middle" class="ts">mean TTFT · c32</text>
+<line x1="425.0" y1="238" x2="800.0" y2="238" class="ln"/>
+<path d="M524.5,238 V199.2 Q524.5,195.2 528.5,195.2 H576.5 Q580.5,195.2 580.5,199.2 V238 Z" class="s1"><title>TensorRT-LLM: 101 ms (runs 97 ms–106 ms)</title></path>
+<line x1="552.5" y1="196.6" x2="552.5" y2="192.9" class="whisk"/><line x1="547.5" y1="192.9" x2="557.5" y2="192.9" class="whisk"/><line x1="547.5" y1="196.6" x2="557.5" y2="196.6" class="whisk"/>
+<text x="552.5" y="185.9" text-anchor="middle" class="tms">101 ms</text>
+<path d="M584.5,238 V95.5 Q584.5,91.5 588.5,91.5 H636.5 Q640.5,91.5 640.5,95.5 V238 Z" class="s3"><title>TensorRT-LLM, block reuse off: 345 ms (runs 342 ms–348 ms)</title></path>
+<line x1="612.5" y1="92.7" x2="612.5" y2="90.0" class="whisk"/><line x1="607.5" y1="90.0" x2="617.5" y2="90.0" class="whisk"/><line x1="607.5" y1="92.7" x2="617.5" y2="92.7" class="whisk"/>
+<text x="612.5" y="83.0" text-anchor="middle" class="tms">345 ms</text>
+<path d="M644.5,238 V194.7 Q644.5,190.7 648.5,190.7 H696.5 Q700.5,190.7 700.5,194.7 V238 Z" class="s2"><title>vLLM: 111 ms (runs 108 ms–114 ms)</title></path>
+<line x1="672.5" y1="192.0" x2="672.5" y2="189.6" class="whisk"/><line x1="667.5" y1="189.6" x2="677.5" y2="189.6" class="whisk"/><line x1="667.5" y1="192.0" x2="677.5" y2="192.0" class="whisk"/>
+<text x="672.5" y="182.6" text-anchor="middle" class="tms">111 ms</text>
+<text x="612.5" y="260" text-anchor="middle" class="tb">Qwen3-1.7B</text>
+<text x="612.5" y="277" text-anchor="middle" class="ts">mean TTFT · c16</text>
+</svg>
